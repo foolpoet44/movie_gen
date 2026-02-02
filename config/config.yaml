@@ -1,0 +1,18 @@
+# 기본 설정
+output_dir: ./output
+temp_dir: ./output/temp
+log_level: INFO
+
+# TTS 설정
+tts_provider: typecast  # typecast | elai | gtts
+# voice_id: korean_professional_female
+# speed: 1.0
+
+# 영상 설정
+video_resolution: [1920, 1080]
+video_fps: 24
+
+# API 키는 .env 파일에서 로드되지만 overrides 가능
+api_keys:
+  google: ""
+  typecast: ""

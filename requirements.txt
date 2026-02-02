@@ -1,0 +1,7 @@
+google-generativeai
+python-pptx
+moviepy==1.0.3
+requests
+pyyaml
+python-dotenv
+pytest
